@@ -51,7 +51,7 @@ class HomePage extends StatelessWidget {
       ),
 
       body: SingleChildScrollView(
-        child: Center(                         // ❤️ This centers everything
+        child: Center(                         // This centers everything
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,  // extra centering
             children: [
